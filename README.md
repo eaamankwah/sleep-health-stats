@@ -415,7 +415,7 @@ Individual high-resolution exports are also saved:
 
 ## Report
 
-A full professional analytical report [Sleep Health Stats Report[(reports/sleep_health_report.pdf) is included in the repository. It contains:
+A full professional analytical report [Sleep Health Stats Report](reports/sleep_health_report.pdf) is included in the repository. It contains:
 
 - **Executive Summary** — High-level overview of all findings
 - **Problem Statement** — Public health context and analytical gaps addressed
