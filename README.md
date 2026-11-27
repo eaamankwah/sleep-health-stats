@@ -1,4 +1,4 @@
-# 😴 Sleep Health & Lifestyle — Statistical Analysis
+#  Sleep Health & Lifestyle — Statistical Analysis
 
 > **A complete descriptive statistics pipeline** for exploring sleep quality, physical activity, cardiovascular health, and lifestyle patterns across 374 adults — featuring multi-measure centre & spread analysis, outlier detection, and publication-quality visualisations.
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Project Overview](#-project-overview)
 - [Dataset](#-dataset)
@@ -30,7 +30,7 @@
 
 ---
 
-## 🔍 Project Overview
+## Project Overview
 
 Sleep disorders and poor sleep quality represent a growing public health crisis — the CDC estimates that over one-third of adults fail to get sufficient sleep each night, with downstream effects on cardiovascular health, cognitive function, and metabolic health.
 
@@ -46,7 +46,7 @@ The analysis goes beyond single-statistic summaries to provide **multiple measur
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 **Source:** [Sleep Health and Lifestyle Dataset — Kaggle](https://www.kaggle.com/datasets/uom190346a/sleep-health-and-lifestyle-dataset)
 
@@ -78,7 +78,7 @@ The analysis goes beyond single-statistic summaries to provide **multiple measur
 
 ---
 
-## 💡 Key Findings
+## Key Findings
 
 ### Physical Activity — Near-Perfect Symmetry
 > Mean (59.17), Median (60.00), and Mode (60) converge at a single point → **symmetric distribution**, skewness = −0.07. Ideal for parametric modelling.
@@ -91,7 +91,7 @@ The analysis goes beyond single-statistic summaries to provide **multiple measur
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 The project follows a clean four-stage data science pipeline — from raw CSV ingestion through to a fully rendered analytical report.
 
@@ -204,44 +204,33 @@ flowchart TD
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
-sleep-health-analysis/
-│
-├── 📄 README.md                          # This file
-│
-├── 📊 data/
-│   └── sleep_health_and_lifestyle_dataset.csv   # Raw dataset (374 × 13)
-│
-├── 🐍 sleep_analysis.py                  # Main analysis script
-│   ├── Data loading & type classification
-│   ├── Measures of centre (mean, median, mode)
-│   ├── Measures of spread (SD, variance, range, IQR)
-│   ├── Outlier detection (1.5 × IQR fence)
-│   └── 4-panel visualisation export
-│
-├── 📈 outputs/
-│   ├── heart_rate_distribution.png       # Histogram + boxplot: Heart Rate
-│   ├── physical_activity_distribution.png  # Histogram: Physical Activity
-│   ├── daily_steps_boxplot.png           # Boxplot: Daily Steps
-│   └── sleep_analysis_plots.png         # Combined 4-panel plot
-│
-└── 📝 sleep_health_report.docx           # Full analytical report (Word)
-    ├── Executive Summary
-    ├── Problem Statement
-    ├── Dataset Description
-    ├── Solution Statement
-    ├── Architecture
-    ├── Statistical Findings (with tables)
-    ├── Conclusion
-    ├── Value Statement
-    └── References (10 sources)
+sleep-health-stats/
+├── data/
+│   └── sleep_health_and_lifestyle_dataset-sleep_health_and_lifestyle_dataset.csv
+├── notebooks/                     # Renamed from 'notebook' to match your other repos
+│   └── statistics.ipynb
+├── outputs/
+│   ├── daily_steps_boxplot.png
+│   ├── heart_rate_distribution.png
+│   └── physical_activity_distribution.png
+├── reports/
+│   ├── analyze-sleep-health-and-lifestyle.pdf
+│   └── sleep_health_report.pdf
+├── src/
+│   └── sleep_analysis.py
+├── .gitignore                     # Ignore .DS_Store, __pycache__/, .ipynb_checkpoints/, venv/
+├── LICENSE                        # MIT License file
+├── README.md                      # Update paths, .pdf extension, and clone URL
+└── requirements.txt
+
 ```
 
 ---
 
-## ⚙️ Installation & Usage
+## Installation & Usage
 
 ### Prerequisites
 
@@ -252,8 +241,8 @@ Python 3.9+
 ### 1 · Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/sleep-health-analysis.git
-cd sleep-health-analysis
+git clone https://github.com/eaamankwah/sleep-health-stats.git
+cd sleep-health-stats
 ```
 
 ### 2 · Install Dependencies
@@ -327,7 +316,7 @@ Plot saved as sleep_analysis_plots.png
 
 ---
 
-## 📐 Statistical Methods
+## Statistical Methods
 
 ### Measures of Centre
 
@@ -363,7 +352,7 @@ Outliers detected: 15 values between 80 and 86 bpm
 
 ---
 
-## 📈 Visualisations
+## Visualisations
 
 The script generates a 4-panel figure (`sleep_analysis_plots.png`) with the following panels:
 
@@ -381,7 +370,7 @@ Individual high-resolution exports are also saved:
 
 ---
 
-## 📋 Results Summary
+## Results Summary
 
 ### Physical Activity Level
 
@@ -424,9 +413,9 @@ Individual high-resolution exports are also saved:
 
 ---
 
-## 📝 Report
+## Report
 
-A full professional analytical report (`sleep_health_report.docx`) is included in the repository. It contains:
+A full professional analytical report [Sleep Health Stats Report[(reports/sleep_health_report.pdf) is included in the repository. It contains:
 
 - **Executive Summary** — High-level overview of all findings
 - **Problem Statement** — Public health context and analytical gaps addressed
@@ -440,7 +429,9 @@ A full professional analytical report (`sleep_health_report.docx`) is included i
 
 ---
 
-## 📚 References
+A summary presentation of the project is available in [Sleep Health Stats Presentation](reports/analyze-sleep-health-and-lifestyle.pdf)
+
+## References
 
 1. Centers for Disease Control and Prevention. (2022). *Sleep and sleep disorders: Data and statistics.* https://www.cdc.gov/sleep/data-statistics.html
 2. Field, A. (2018). *Discovering statistics using IBM SPSS statistics* (5th ed.). SAGE Publications.
@@ -455,7 +446,7 @@ A full professional analytical report (`sleep_health_report.docx`) is included i
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License.
 
